@@ -1,0 +1,67 @@
+.App {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.input-box {
+  width: 200px;
+  padding: 2px 5px;
+  margin-block-end: 16px;
+}
+
+.container {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.wrapper-img {
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  padding: 5px 8px;
+  border-radius: 6px;
+  margin-block: 5px;
+  cursor: pointer;
+  word-wrap: wrap;
+
+  &:hover {
+    transform: scale(0.95);
+    transition: 3s linear;
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  margin: 2rem 3px;
+  background-color: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  border-radius: 5px;
+  padding: 8px 12px;
+}
+
+.btn-bg {
+  background-color: rgba(128, 128, 128, 0.349);
+  color: #ffff;
+}
+
+.left-page-hero > button,
+.right-page-hero > button{
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  background-color: transparent;
+  border-radius: 5px;
+  padding: 8px 12px;
+}
+
+@media (max-width : 800px) {
+
+  .container {
+    display: flex;
+    justify-content: center;
+  }
+}
